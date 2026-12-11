@@ -304,17 +304,18 @@ export default function Home() {
           
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-5 auto-rows-[140px] md:auto-rows-[250px] grid-flow-row-dense">
             {[
-              { year: "2025", title: "春の特別公演", img: "/images/gallery/実績1_v2.jpg", span: "col-span-2 lg:col-span-2 row-span-2" },
-              { year: "2024", title: "Winter Dance", img: "/images/gallery/実績2.jpg", span: "col-span-1 row-span-2" },
+              { year: "2026", title: "コンサート公演", img: "/images/gallery/実績12.jpg", span: "col-span-2 lg:col-span-2 row-span-2", pos: "object-[center_35%]" },
+              { year: "2026", title: "ソロ歌唱", img: "/images/gallery/実績14.jpg", span: "col-span-1 row-span-2", pos: "object-[center_20%]" },
               { year: "2024", title: "Autumn Festival", img: "/images/gallery/実績3.jpg", span: "col-span-1 row-span-1" },
               { year: "2023", title: "The Shining Stars", img: "/images/gallery/実績4_v2.jpg", span: "col-span-1 md:col-span-2 lg:col-span-1 row-span-1" },
               { year: "2025", title: "舞台公演", img: "/images/gallery/実績10.jpg", span: "col-span-2 lg:col-span-2 row-span-2" },
-              { year: "2025", title: "デュエット", img: "/images/gallery/実績11.jpg", span: "col-span-1 lg:col-span-1 row-span-2" },
+              { year: "2022", title: "First Step", img: "/images/gallery/実績8.jpg", span: "col-span-1 row-span-2" },
+              { year: "2026", title: "デュエットステージ", img: "/images/gallery/実績13.jpg", span: "col-span-1 row-span-1", pos: "object-[center_20%]" },
               { year: "2023", title: "Summer Concert", img: "/images/gallery/実績5.jpg", span: "col-span-1 row-span-1" },
-              { year: "2022", title: "Melody of Dreams", img: "/images/gallery/実績6.jpg", span: "col-span-1 lg:col-span-1 row-span-1" },
-              { year: "2022", title: "First Step", img: "/images/gallery/実績8.jpg", span: "col-span-1 md:col-span-2 lg:col-span-1 row-span-1" },
-              { year: "2021", title: "Overture", img: "/images/gallery/実績9.jpg", span: "col-span-1 row-span-1" },
-              { year: "2020", title: "Studio Live", img: "/images/gallery/実績7.jpg", span: "col-span-2 md:col-span-3 lg:col-span-2 row-span-1" }
+              { year: "2026", title: "スタジオパフォーマンス", img: "/images/gallery/実績15.jpg", span: "col-span-1 row-span-1", pos: "object-[center_72%]" },
+              { year: "2024", title: "Winter Dance", img: "/images/gallery/実績2.jpg", span: "col-span-1 row-span-1" },
+              { year: "2022", title: "Melody of Dreams", img: "/images/gallery/実績6.jpg", span: "col-span-1 row-span-1" },
+              { year: "2025", title: "デュエット", img: "/images/gallery/実績11.jpg", span: "col-span-1 row-span-1" }
             ].map((perf, i) => (
               <div 
                 key={i} 
@@ -325,7 +326,7 @@ export default function Home() {
                   src={perf.img}
                   alt={perf.title}
                   fill
-                  className="object-cover transition-all duration-700 md:group-hover:scale-110 md:opacity-90 md:group-hover:opacity-100"
+                  className={`object-cover ${perf.pos ?? "object-center"} transition-all duration-700 md:group-hover:scale-110 md:opacity-90 md:group-hover:opacity-100`}
                 />
                 {/* 年・タイトルオーバーレイ — 一時非表示（将来再開用）
                 <div className="absolute inset-0 bg-linear-to-t from-stone-900/80 via-transparent to-transparent opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-500" />
